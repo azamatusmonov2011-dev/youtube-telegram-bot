@@ -1,0 +1,18 @@
+{
+  "name": "youtube-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@distube/yt-dlp": "^2.0.1",
+    "dotenv": "^16.6.1",
+    "telegraf": "^4.16.3"
+  },
+  "description": "",
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
